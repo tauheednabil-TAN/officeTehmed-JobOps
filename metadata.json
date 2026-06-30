@@ -1,0 +1,6 @@
+{
+  "name": "Sitcom Job Hunt Simulator",
+  "description": "An interactive, full-stack automated job hunt application styled like an Office sitcom simulation. Upload your CV, portfolio, and LinkedIn profile to unlock Dwight, Michael, Pam, and Jim agents who search, generate cover letters, and 'apply' with hilarious sitcom updates in a retro RPG grid office.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
